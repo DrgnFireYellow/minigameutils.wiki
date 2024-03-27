@@ -1,7 +1,7 @@
 ## Checkpoint
 Arguments: None
 
-Creates a simple pressure plate and command block to set the players spawnpoint at the users position.
+Creates a simple pressure plate and command block to set the player's spawnpoint at the users position.
 
 ## Voidpit
 Arguments: None
