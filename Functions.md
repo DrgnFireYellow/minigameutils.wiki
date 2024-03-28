@@ -32,3 +32,8 @@ Moves the closest player's camera in a smooth transition from the position at `s
 Arguments: `tag`, `command`
 
 Places an interaction entity at the users position with command blocks where the user is looking to run the specified command when said interaction is right clicked.
+
+## Hologram
+Arguments: `text`
+
+Spawns a hologram with the specified text at the users feet.
